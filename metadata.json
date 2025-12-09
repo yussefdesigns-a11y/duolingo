@@ -1,0 +1,7 @@
+{
+  "name": "LingoLeap",
+  "description": "A gamified, AI-powered language learning companion for French and English.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
